@@ -57,3 +57,4 @@ Ahora vamos a ajustar la base de datos, como usuario vamos a dejar Root, que es 
 
 ![](https://github.com/IkerCG2003/Uf4_A1_Instalacion_Moodle/blob/main/ajustes%20base%20de%20datos.png)
 
+En los siguientes pasos, vamos a darle a "Continuar" hasta que se ejecute la instalación.

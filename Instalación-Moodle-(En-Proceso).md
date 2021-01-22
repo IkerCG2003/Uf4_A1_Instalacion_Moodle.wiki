@@ -26,7 +26,7 @@ Además de esos enlaces, veremos dos archivos para descargar Moodle en un Host. 
 
 ![Descarga Moodle](https://github.com/IkerCG2003/Uf4_A1_Instalacion_Moodle/blob/main/descarga%20moodle.png)
 
-Una vez hayamos elegido el sistema operativo en el que vamos a descargar Moodle (Windows en nuestro caso), clicamos en el enlace. Nos redirige a una pestaña para descargar una versión Moodle en la versión que queramos. Como hemos dicho, elegiremos la más reciente (la 4.0 en la fecha a la que se ha hecho esta documentación).
+Una vez hayamos elegido el sistema operativo en el que vamos a descargar Moodle (Windows en nuestro caso), clicamos en el enlace. Nos redirige a una pestaña para descargar Moodle en la versión que queramos. Como hemos dicho, elegiremos la más reciente (la 4.0 en la fecha a la que se ha hecho esta documentación).
 
 ![Versión Moodle](https://github.com/IkerCG2003/Uf4_A1_Instalacion_Moodle/blob/main/version%20moodle.png)
 

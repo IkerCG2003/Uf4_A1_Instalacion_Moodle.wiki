@@ -1,4 +1,4 @@
-### Instalación Moodle
+# Instalación Moodle
 
 ## Tarea Previa de Comprobación
 

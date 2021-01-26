@@ -43,10 +43,24 @@ A partir de aquí tenemos que configurar Moodle. Lo primero que tenemos que hace
 
 Ahora vamos a escoger donde queremos que se instale Moodle y la dirección web que queramos que tenga para acceder a él. Lo vamos a dejar tal y como viene por defecto.
 
-![](https://github.com/IkerCG2003/Uf4_A1_Instalacion_Moodle/blob/main/ruta%20moodle.png)
+![](https://github.com/IkerCG2003/Uf4_A1_Instalacion_Moodle/blob/main/direccion%20web.png)
 
-Ahora vamos a ajustar la base de datos, como usuario vamos a dejar Root, que es el que viene por defecto y el campo de Contraseña vacío. El resto se puede configurar libremente. Nosotros lo vamos a dejar tal y como viene por defecto nuevamente.
+Lo siguiente es seleccionar el controlador de la base de datos. Nosotros vamos a usar MariaDB. Pero se puede escoger cualquiera.
 
-![](https://github.com/IkerCG2003/Uf4_A1_Instalacion_Moodle/blob/main/ajustes%20base%20de%20datos.png)
+![](https://github.com/IkerCG2003/Uf4_A1_Instalacion_Moodle/blob/main/controlador.png)
 
-En los siguientes pasos, vamos a darle a "Continuar" hasta que se ejecute la instalación.
+Y tenemos que llenar los campos que nos pide. Nosotros lo rellenaremos de la siguiente forma: 
+
+![](https://github.com/IkerCG2003/Uf4_A1_Instalacion_Moodle/blob/main/moodle%20base%20datos.png)
+
+En la próxima pestaña nos aparecerá una comprobación para ver si hay algún tipo de error, si lo hay tendremos que arreglarlo, si no lo hay, clicamos en instalar.
+
+![](https://github.com/IkerCG2003/Uf4_A1_Instalacion_Moodle/blob/main/comprobacion1.png)
+
+![](https://github.com/IkerCG2003/Uf4_A1_Instalacion_Moodle/blob/main/comprobacion2.png)
+
+Clicamos en continuar y se instalará.
+
+![](https://github.com/IkerCG2003/Uf4_A1_Instalacion_Moodle/blob/main/instalacion.png)
+
+

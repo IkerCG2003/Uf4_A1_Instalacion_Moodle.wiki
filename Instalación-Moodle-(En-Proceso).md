@@ -69,3 +69,5 @@ Una vez instalada, tendremos que rellenar una serie de campos para poder acceder
 
 ![](https://github.com/IkerCG2003/Uf4_A1_Instalacion_Moodle/blob/main/datos%20moodle.png)
 
+Después de eso, tendremos que personalizarla, esto es a elección de cada uno. Una vez instalada, ya podremos acceder.
+

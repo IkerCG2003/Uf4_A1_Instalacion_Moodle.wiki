@@ -61,6 +61,6 @@ En la próxima pestaña nos aparecerá una comprobación para ver si hay algún 
 
 Clicamos en continuar y se instalará.
 
-![](https://github.com/IkerCG2003/Uf4_A1_Instalacion_Moodle/blob/main/instalacion.png)
+https://github.com/IkerCG2003/Uf4_A1_Instalacion_Moodle/blob/main/instalacion2.png
 
-
+**PUEDE TOMAR UNOS MINUTOS**

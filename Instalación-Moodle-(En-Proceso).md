@@ -69,5 +69,11 @@ Una vez instalada, tendremos que rellenar una serie de campos para poder acceder
 
 ![](https://github.com/IkerCG2003/Uf4_A1_Instalacion_Moodle/blob/main/datos%20moodle.png)
 
-Después de eso, tendremos que personalizarla, esto es a elección de cada uno. Una vez instalada, ya podremos acceder.
+Después de eso, tendremos que personalizarla, esto es a elección de cada uno. Una vez rellenemos los datos, clicamos en continuar y se iniciará la instalación. Una vez instalado nos pedirá que iniciemos sesión con nuestro usuario y contraseña. Una vez hecho esto ya podremos acceder.
+
+![](https://github.com/IkerCG2003/Uf4_A1_Instalacion_Moodle/blob/main/iniciar%20sesion.png)
+
+![](https://github.com/IkerCG2003/Uf4_A1_Instalacion_Moodle/blob/main/moodle%20instalado.png)
+
+Y listo, ya estaría instalado.
 

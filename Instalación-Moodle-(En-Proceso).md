@@ -94,3 +94,5 @@ Esto hará que se nos marque  todo lo que coincide con la búsqueda. Ahora tenem
 ![](https://github.com/IkerCG2003/Uf4_A1_Instalacion_Moodle/blob/main/intl%20configurado.png)
 
 Hecho esto, el error ya estaría solucionado.
+
+

@@ -77,3 +77,5 @@ Después de eso, tendremos que personalizarla, esto es a elección de cada uno. 
 
 Y listo, ya estaría instalado.
 
+### Errores comunes que suelen aparecer
+

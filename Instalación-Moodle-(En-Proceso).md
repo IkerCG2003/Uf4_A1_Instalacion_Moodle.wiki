@@ -79,3 +79,18 @@ Y listo, ya estaría instalado.
 
 ### Errores comunes que suelen aparecer
 
+**La extensión Intl es necesaria en Moodle 3.4 en adelante**
+
+Lo que hay que hacer para que solucionar el error, es entrar en XAMPP, clicar en la configuración de Apache y entrar en "PHP.ini".
+
+![](https://github.com/IkerCG2003/Uf4_A1_Instalacion_Moodle/blob/main/php%20ini.png)
+
+Se nos abrirá un Bloc de Notas. Para facilitarnos la búsqueda de lo que tenemos que cambiar, clicamos en Edición>Búsqueda y escribimos intl.
+
+![](https://github.com/IkerCG2003/Uf4_A1_Instalacion_Moodle/blob/main/buscar%20intl.png)
+
+Esto hará que se nos marque  todo lo que coincide con la búsqueda. Ahora tenemos que buscar la línea: ;extension=intl. Lo que hay que hacer es quitar el punto y la coma ( **_;_**). Y guardar.
+
+![](https://github.com/IkerCG2003/Uf4_A1_Instalacion_Moodle/blob/main/intl%20configurado.png)
+
+Hecho esto, el error ya estaría solucionado.
